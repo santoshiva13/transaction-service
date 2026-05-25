@@ -1,0 +1,20 @@
+Path Kafka placed in local machine:
+cd C:\kafka\bin\windows
+
+Command to Start Zookeeper:
+zookeeper-server-start.bat zookeeper.properties
+
+Command to Start Kafka:
+kafka-server-start.bat server.properties
+
+Command to Create a Topic:	
+kafka-topics.bat --create --topic transaction-events --bootstrap-server localhost:9092 --partitions 1 --replication-factor 1
+
+List All Topics:
+kafka-topics.bat --list --bootstrap-server localhost:9092
+
+Describe Topic Details:
+kafka-topics.bat --describe --topic transaction-events --bootstrap-server localhost:9092
+
+View Live Messages in Kafka Topic:	
+kafka-console-consumer.bat --topic transaction-events --from-beginning --bootstrap-server localhost:9092
