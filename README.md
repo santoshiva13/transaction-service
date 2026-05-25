@@ -83,7 +83,8 @@ cd transaction-service
 
 🧪 Running Unit Tests
 The test infrastructure relies on JUnit 5 testing layers and Mockito behaviors to execute assertions without corrupting external state components.
-To fire up the complete suite of controller and unit service mocks, execute:
+To fire up the complete suite of controller and unit service mocks.
+execute:
 mvn test
 [INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0
 [INFO] BUILD SUCCESS
