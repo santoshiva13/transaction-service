@@ -5,9 +5,9 @@ A robust, Spring Boot-based financial transaction microservice designed to safel
 ## 🚀 Features
 
 - **Transaction Lifecycle Management**: Accepts incoming transactions via REST, validates data, and stages them with a stateful tracking architecture (`PENDING`, tracking retry limits).
-- **Decoupled Financial Settlement**: Separates transaction submission logic from account-balance deduction logic using distinct transactional boundary limits (`Propagation.REQUIRES_NEW`).
+- **Decoupled Financial Settlement**: Separates transaction submission logic from account-balance deduction logic using distinct transactional boundary limits.
 - **Strict Execution Validation**: Implements a double-check paradigm where balances are checked during transaction staging and re-verified immediately before modifying the ledger to prevent overdraft races.
-- **In-Memory Efficiency**: Configured to interface smoothly with an embedded database framework (e.g., H2 Database).
+- **In-Memory Efficiency**: Configured to interface smoothly with an embedded database framework (H2 Database).
 - **Robust Scheduling Capability**: Pre-configured with `@EnableScheduling` to enable asynchronous batch execution or auto-retry loops.
 
 
